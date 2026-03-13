@@ -44,7 +44,7 @@ git push -u origin main
    SMTP_HOST=smtp.gmail.com
    SMTP_PORT=587
    SMTP_USER=sahil19908@gmail.com
-   SMTP_PASS=fptttbcitlogslgk
+   SMTP_PASS=
    FRONTEND_URL=https://YOUR_FRONTEND_URL.vercel.app
    MAX_FILE_SIZE_MB=10
    ```
